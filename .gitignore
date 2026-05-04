@@ -1,3 +1,7 @@
 ResonantFieldIdea.pdf
 .DS_Store
 .context
+node_modules
+dist
+.vercel
+.vite
