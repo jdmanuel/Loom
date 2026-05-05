@@ -75,7 +75,7 @@ export default function App() {
 
       <div className="app-frame">
         <header className="panel intro-panel">
-          <p className="eyebrow">Resonant Field / v0.1 visual prototype</p>
+          <p className="eyebrow">glassweb / v0.1 instrument prototype</p>
           <div className="intro-panel__content">
             <div>
               <h1>Drag the lattice and let it ring!</h1>
